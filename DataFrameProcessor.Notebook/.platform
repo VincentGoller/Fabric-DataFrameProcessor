@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "DataFrameProcessor"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "27e727e0-72db-8145-4201-d42132d2145e"
+  }
+}
